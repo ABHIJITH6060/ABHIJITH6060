@@ -69,7 +69,7 @@
 
 📧 Email: abhijithabhi6060@gmail.com
 
-💼 LinkedIn: YOUR_LINKEDIN_URL
+💼 LinkedIn:https://www.linkedin.com/in/abhijith-a-928673248
 
 💻 GitHub: https://github.com/YOUR_GITHUB_USERNAME
 
