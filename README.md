@@ -1,4 +1,7 @@
-<h1 align="center">Hi 👋, I'm Abhijith A</h1>
+<h1 align="center">
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=35&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Hi+👋,+I'm+Abhijith+A;AI+%26+Data+Science+Graduate;Data+Analyst;Python+Developer;Power+BI+%7C+SQL+%7C+Machine+Learning" />
+</p>
 
 <h3 align="center">
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Artificial+Intelligence+%26+Data+Science+Graduate;Data+Analyst+%7C+Machine+Learning+Enthusiast;Power+BI+Developer;Python+%7C+SQL+%7C+Django;Always+Learning+New+Technologies+🚀" />
